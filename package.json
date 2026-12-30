@@ -9,7 +9,7 @@
     "test:ts": "node --test \"test/**/*.test.ts\""
   },
   "devDependencies": {
-    "typescript": "^7.0",
+    "typescript": "^7.1",
     "@types/node": "^26"
   }
 }
